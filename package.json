@@ -1,0 +1,17 @@
+{
+  "name": "web-auto-comment",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Website comment automation framework with site profiles, risk guard, dedupe, and verification-first reporting.",
+  "bin": {
+    "web-auto-comment": "cli/run-comment.js"
+  },
+  "scripts": {
+    "comment": "node cli/run-comment.js",
+    "check": "node cli/run-comment.js --help"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}

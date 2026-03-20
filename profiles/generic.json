@@ -1,0 +1,15 @@
+{
+  "site": "generic",
+  "match": ["*"],
+  "requires_login": true,
+  "login_signals": [".avatar", ".user-menu"],
+  "logged_out_signals": ["a[href*='login']", "button.login"],
+  "comment_box_selectors": ["textarea", "[contenteditable='true']", ".comment-editor"],
+  "submit_selectors": ["button[type='submit']", "button"],
+  "success_signals": [".comment-item", ".toast-success"],
+  "anti_bot_signals": ["iframe[src*='captcha']", "text=验证", "text=CAPTCHA", "text=too frequent"],
+  "input_mode": "auto",
+  "fallback_input_mode": "js-eval",
+  "submit_mode": "click",
+  "notes": ["Prefer dry-run for first use"]
+}

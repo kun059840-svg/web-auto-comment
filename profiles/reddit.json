@@ -1,0 +1,15 @@
+{
+  "site": "reddit",
+  "match": ["reddit.com", "old.reddit.com", "www.reddit.com"],
+  "requires_login": true,
+  "login_signals": ["#USER_DROPDOWN_ID", "button[aria-label*='Open user menu']"],
+  "logged_out_signals": ["a[href*='login']", "text=Log In"],
+  "comment_box_selectors": [".usertext-edit textarea", "textarea", "[contenteditable='true']"],
+  "submit_selectors": ["button[type='submit']", ".save", "button"],
+  "success_signals": [".comment", "text=comment"],
+  "anti_bot_signals": ["iframe[src*='captcha']", "text=try again later"],
+  "input_mode": "js-eval",
+  "fallback_input_mode": "type",
+  "submit_mode": "click",
+  "notes": ["Old Reddit may be easier for comment interactions"]
+}

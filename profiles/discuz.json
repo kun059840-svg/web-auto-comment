@@ -1,0 +1,15 @@
+{
+  "site": "discuz-like",
+  "match": ["forum.php", "thread-", "discuz"],
+  "requires_login": true,
+  "login_signals": [".vwmy", ".avt"],
+  "logged_out_signals": ["text=登录", "a[href*='login']"],
+  "comment_box_selectors": ["textarea", "[contenteditable='true']", ".edt", "iframe"],
+  "submit_selectors": ["button", "input[type='submit']", ".pn"],
+  "success_signals": [".plhin", ".pcb", "text=发表成功", "text=回复"],
+  "anti_bot_signals": ["text=操作过于频繁", "text=发帖间隔", "iframe[src*='captcha']"],
+  "input_mode": "auto",
+  "fallback_input_mode": "js-eval",
+  "submit_mode": "click",
+  "notes": ["Reply editor may only appear after clicking reply"]
+}

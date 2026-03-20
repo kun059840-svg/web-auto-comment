@@ -1,0 +1,15 @@
+{
+  "site": "wordpress",
+  "match": ["wp-comments-post", "/comments/"],
+  "requires_login": false,
+  "login_signals": [],
+  "logged_out_signals": [],
+  "comment_box_selectors": ["textarea[name='comment']", "#comment", "textarea"],
+  "submit_selectors": ["#submit", "button[type='submit']"],
+  "success_signals": ["#comments", ".comment-list", "text=awaiting moderation"],
+  "anti_bot_signals": ["iframe[src*='captcha']", "text=too frequent"],
+  "input_mode": "fill",
+  "fallback_input_mode": "type",
+  "submit_mode": "click",
+  "notes": ["Watch for moderation-hold state"]
+}
